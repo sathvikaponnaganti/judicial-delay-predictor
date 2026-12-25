@@ -1,0 +1,22 @@
+﻿# large data and trained models (regenerate with the steps in README.md)
+data/*
+!data/final_classifier_results.csv
+!data/final_regression_results.json
+!data/final_importance.csv
+!data/calibration_results.json
+!data/lift_table.csv
+!data/backlog_state_year.csv
+!data/backlog_district.csv
+!data/audit_final.csv
+!data/decay_results.csv
+*.joblib
+
+# old version, scratch files and tooling
+old_2018_version/
+tools/
+patch_*.py
+*.before_calibration.*
+__pycache__/
+node_modules/
+dashboard/dist/
+.env

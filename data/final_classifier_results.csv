@@ -1,0 +1,5 @@
+variant,accuracy,f1_weighted,auc,delayed_precision,delayed_recall,delayed_f1,majority_baseline
+1 base (with gender),0.6843,0.6938,0.7759,0.5129,0.7811,0.6192,0.6714
+2 + severity (with gender),0.6814,0.6908,0.7846,0.5096,0.8073,0.6248,0.6714
+"3 + severity, no gender",0.6828,0.6924,0.7815,0.5112,0.7947,0.6222,0.6714
+"4 form-matched (no court, judge, gender) [deployed]",0.6791,0.6889,0.7571,0.5078,0.7707,0.6122,0.6714

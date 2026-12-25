@@ -1,0 +1,15 @@
+{
+  "raw_target": {
+    "mae": 3.978,
+    "rmse": 5.244,
+    "r2": 0.182
+  },
+  "log_target": {
+    "mae": 3.359,
+    "rmse": 5.048,
+    "r2": 0.242
+  },
+  "median_baseline_mae": 4.295,
+  "n_test": 469971,
+  "deployed_target": "log1p"
+}

@@ -1,0 +1,12 @@
+{
+  "train_cases": 2100000,
+  "calibration_cases": 350000,
+  "test_cases": 350000,
+  "test_delayed_share": 0.3283,
+  "auc": 0.7534,
+  "brier_calibrated": 0.1816,
+  "brier_base_rate": 0.2205,
+  "accuracy_at_0_5": 0.7196,
+  "recall_at_0_5": 0.4309,
+  "precision_at_0_5": 0.6019
+}
